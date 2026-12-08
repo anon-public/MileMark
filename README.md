@@ -57,7 +57,7 @@ Mobile (Expo) → SQLite Database → App responds accordingly
 
 Install the latest version of the MileMark app ```.apk``` from the releases section on your Android platform. No need to run the frontend code for the mobile platform app. For the web version, you need to run the following code in the terminal:
 
-### For Web version (only)
+### For Web version
 ```bash
 cd app/frontend
 npx expo start --clear
